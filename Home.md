@@ -1,0 +1,3 @@
+Welcome to the DungeonGenerator wiki!
+
+If you are intending to download this code for any reason, please note that it currently depends on the inclusion of [Zelle's graphics.py file.](http://mcsp.wartburg.edu/zelle/python/). This may not be a permanent decision, but until then the code will attempt to comply with Zelle's use of the GPL License it is currently distributed under. It is not currently included as part of the git repository hosted on GitHub, and can be overridden by any derivative or similarly named file.
